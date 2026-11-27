@@ -1,4 +1,4 @@
-# Mercurio360
+# Hermes
 
 MVP de un catálogo científico georreferenciado y colaborativo sobre mercurio. La interfaz funciona sin datos precargados para evitar presentar información científica inventada.
 
@@ -23,7 +23,7 @@ Mientras no se configure Supabase, los registros se guardan en `localStorage` de
 
 ## Estado de las funciones
 
-- Funcional: inicio, carga manual, revisión, catálogo, ficha, filtros, mapa esquemático, cobertura, señales de coincidencia y portal comunitario básico.
+- Funcional: inicio, carga manual, revisión, catálogo, ficha, filtros, mapa cartográfico interactivo, cobertura, señales de coincidencia y portal comunitario básico.
 - Prototipo identificado: autenticación institucional y extracción desde PDF mediante IA.
 - Pendiente de contenido validado: estudios iniciales, traducciones, audios y materiales comunitarios descargables.
 
@@ -32,4 +32,3 @@ Mientras no se configure Supabase, los registros se guardan en `localStorage` de
 - Frontend: Vercel.
 - Datos, autenticación y archivos: Supabase.
 - Producción base estimada: US$45/mes antes de dominio y consumo adicional.
-# Mercurio360
